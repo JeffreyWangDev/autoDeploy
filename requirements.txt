@@ -1,5 +1,5 @@
-starlette==0.41.2
-fastapi==0.115.4
-docker==7.1.0
-fastapi-cli==0.0.5
-requests==2.32.3
+starlette==1.10.0
+fastapi==0.166.0
+docker==7.2.0
+fastapi-cli==0.0.34
+requests==2.34.2
